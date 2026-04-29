@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+    <title>New Visit Registration</title>
+</head>
+
+<body>
+    <main>
+        <header class="main-header">
+            <h1>New Visit Registration</h1>
+            <p>Documenting pastoral care and fellowship visits across the Stake.</p>
+        </header>
+
+        <form class="grid-form">
+            <div class="column">
+                <fieldset class="member-info">
+                    <legend><i class="fa-solid fa-user"></i>MEMBER INFORMATION
+                    </legend>
+
+                    <div class="input-group">
+                        <label for="full-name">Full Name:</label>
+                        <input type="text" id="full-name" placeholder="Enter member name">
+                    </div>
+
+                    <div class="input-group">
+                        <label for="address">Address:</label>
+                        <input type="text" id="address" placeholder="Street, City, Postal Code">
+                    </div>
+                    <div class="input-group">
+                        <label for="phone">Phone Number:</label>
+                        <input type="text" id="phone" placeholder="+1 (555) 000-0000">
+                    </div>
+                </fieldset>
+
+                <fieldset>
+                    <legend>
+                        <i class="fa-solid fa-file-lines"></i>VISIT DETAILS
+                    </legend>
+                    <div class="input-group">
+                        <label for="comments">Comments & Observations:</label>
+                        <textarea id="comments"
+                            placeholder="Describe the visit context, needs identified..."></textarea>
+                    </div>
+                </fieldset>
+            </div>
+
+            <div class="column">
+                <fieldset>
+                    <legend>
+                        <i class="fa-solid fa-clock"></i>LOGISTICS
+                    </legend>
+                    <div class="row">
+                        <div class="input-group">
+                            <label for="visit-date">Date:</label>
+                            <input type="date" id="visit-date">
+                        </div>
+
+                        <div class="input-group">
+                            <label for="time">Time:</label>
+                            <input type="time" id="time">
+                        </div>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="visit-status">Visit Status:</label>
+                        <select id="visit-status">
+                            <option value="">Select Status</option>
+                            <option value="pen">Pending</option>
+                            <option value="ip">In Progress</option>
+                            <option value="com">Completed</option>
+                        </select>
+                    </div>
+
+                    <div class="input-group">
+                        <label for="registrar-name">Registrar Name:</label>
+                        <input type="text" id="registrar-name" placeholder="Full name of registrar">
+                    </div>
+                </fieldset>
+
+                <iframe class="location-preview"
+                    src="https://www.openstreetmap.org/export/embed.html?bbox=-77.05%2C-12.08%2C-76.95%2C-11.98&layer=mapnik"
+                    style="border: none;">
+                </iframe>
+
+                <button type="submit">
+                    <i class="fa-solid fa-floppy-disk"></i>Guardar Registro</button>
+                <p class="footer-note"><small>Information recorded is used for internal congregational support
+                        only.</small></p>
+            </div>
+        </form>
+    </main>
+
+</body>
+
+</html>
